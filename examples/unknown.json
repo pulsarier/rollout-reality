@@ -1,0 +1,27 @@
+{
+  "claim": "Sharing is enabled for every paid account.",
+  "snapshot": "Fictional production, 2026-06-01 12:00 UTC",
+  "audience": {
+    "plan": [
+      "Pro",
+      "Team"
+    ]
+  },
+  "flag": {
+    "enabled": true,
+    "percent": 50,
+    "requires": {}
+  },
+  "accounts": [
+    {
+      "id": "G",
+      "plan": "Pro",
+      "region": "US",
+      "version": "4.3.0",
+      "bucket": null
+    },
+    {
+      "id": "H"
+    }
+  ]
+}

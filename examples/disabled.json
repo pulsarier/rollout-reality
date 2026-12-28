@@ -1,0 +1,66 @@
+{
+  "claim": "Export is live for all paid accounts.",
+  "snapshot": "Fictional production, 2026-06-01 12:00 UTC",
+  "audience": {
+    "plan": [
+      "Pro",
+      "Team"
+    ]
+  },
+  "flag": {
+    "enabled": false,
+    "percent": 100,
+    "requires": {}
+  },
+  "accounts": [
+    {
+      "id": "A",
+      "plan": "Pro",
+      "region": "US",
+      "version": "4.10.0",
+      "bucket": 9
+    },
+    {
+      "id": "B",
+      "plan": "Pro",
+      "region": "US",
+      "version": "4.2.0",
+      "bucket": 10
+    },
+    {
+      "id": "C",
+      "plan": "Team",
+      "region": "US",
+      "version": "4.3.0",
+      "bucket": 3
+    },
+    {
+      "id": "D",
+      "plan": "Pro",
+      "region": "CA",
+      "version": "4.2.0",
+      "bucket": 0
+    },
+    {
+      "id": "E",
+      "plan": "Pro",
+      "region": "US",
+      "version": "4.1.9",
+      "bucket": 5
+    },
+    {
+      "id": "F",
+      "plan": "Free",
+      "region": "US",
+      "version": "4.3.0",
+      "bucket": 1
+    },
+    {
+      "id": "G",
+      "plan": "Pro",
+      "region": "US",
+      "version": "4.3.0",
+      "bucket": null
+    }
+  ]
+}

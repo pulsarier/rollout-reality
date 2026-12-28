@@ -1,0 +1,28 @@
+{
+  "claim": "Offline mode is available on iOS.",
+  "snapshot": "Fictional production, 2026-06-01 12:00 UTC",
+  "audience": {
+    "platform": [
+      "iOS"
+    ]
+  },
+  "flag": {
+    "enabled": true,
+    "percent": 100,
+    "requires": {
+      "platform": [
+        "Android"
+      ]
+    }
+  },
+  "accounts": [
+    {
+      "id": "I",
+      "platform": "iOS"
+    },
+    {
+      "id": "J",
+      "platform": "Android"
+    }
+  ]
+}
